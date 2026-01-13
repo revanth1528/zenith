@@ -24,6 +24,7 @@ public class SentryConfiguration {
             options.setEnableExternalConfiguration(true);
             options.setDebug(true);
             options.setTracesSampleRate(1.0);
+            options.setAttachStacktrace(true);
         });
     }
 }
